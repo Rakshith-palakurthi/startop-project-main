@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Local Site",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:8000/index.html"
+    }
+  ]
+}
