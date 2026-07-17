@@ -6,6 +6,11 @@
     "/^git config --global url\\.\"https://github\\.com/\"\\.insteadOf git://github\\.com/ ; git add \\. ; git commit -m \"Update code\" ; git push origin main$/": {
       "approve": true,
       "matchCommandLine": true
+    },
+    "git remote": true,
+    "/^python -m http\\.server 8000$/": {
+      "approve": true,
+      "matchCommandLine": true
     }
   }
 }
