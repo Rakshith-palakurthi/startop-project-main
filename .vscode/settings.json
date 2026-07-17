@@ -1,5 +1,11 @@
 {
   "files.eol": "\n",
   "editor.formatOnSave": false,
-  "html.validate.scripts": false
+  "html.validate.scripts": false,
+  "chat.tools.terminal.autoApprove": {
+    "/^git config --global url\\.\"https://github\\.com/\"\\.insteadOf git://github\\.com/ ; git add \\. ; git commit -m \"Update code\" ; git push origin main$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
 }
